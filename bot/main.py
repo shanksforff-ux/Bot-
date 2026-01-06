@@ -46,6 +46,8 @@ async def main():
     app = Client(
         name="bot",
         bot_token=config.BOT_TOKEN,
+        api_id=23753154,
+        api_hash="dc112772d66a6a5229837e75d9cdcf1c",
         # You can add other settings here (workdir, plugins, etc.)
     )
 
