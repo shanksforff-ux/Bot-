@@ -5,7 +5,7 @@ import os
 from pathlib import Path
 
 # Bot token (REQUIRED) — set as environment variable BOT_TOKEN
-BOT_TOKEN = os.environ.get("BOT_TOKEN")
+BOT_TOKEN = os.environ.get("8467309486:AAHOZOiRTff9ITQdxrjtBK09jSlhFzIAkrQ")
 if not BOT_TOKEN:
     raise RuntimeError("BOT_TOKEN environment variable is required")
 
@@ -13,7 +13,7 @@ if not BOT_TOKEN:
 # OWNER_ID must be set to the Telegram integer user id of the bot owner (required)
 # You can set multiple admins by comma-separated IDs in ADMIN_IDS env var
 try:
-    OWNER_ID = int(os.environ.get("OWNER_ID", "0"))
+    OWNER_ID = int(os.environ.get("OWNER_ID", "8401397529"))
 except ValueError:
     OWNER_ID = 0
 
